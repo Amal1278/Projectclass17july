@@ -3,4 +3,7 @@
   <groupId>projectone</groupId>
   <artifactId>org.proj.class</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  <dependencies>
+  <dependency <artifactId>selenium4.2</artifactId> />
+  </dependencies>
 </project>
